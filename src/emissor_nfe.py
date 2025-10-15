@@ -7,7 +7,7 @@ from selenium.webdriver.common.by import By
 
 load_dotenv()
 
-login = str(os.getenv('MY_CNPJ'))
+login = str(os.getenv('MEU_CNPJ'))
 password = str(os.getenv('SENHA'))
 
 # Open Browser
